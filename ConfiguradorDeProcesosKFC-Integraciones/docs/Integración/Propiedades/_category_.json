@@ -1,0 +1,8 @@
+{
+    "label": "Propiedades",
+    "position": 6,
+    "link": {
+      "type": "generated-index",
+      "description": "En esta documentación, se presenta una guía completa sobre cómo gestionar propiedades e integraciones dentro del sistema MaxPoint. Este documento proporciona una descripción detallada de las funcionalidades disponibles, incluyendo la visualización, edición, creación, activación e inactivación de propiedades, así como la configuración de autenticación en repositorios."
+    }
+  }

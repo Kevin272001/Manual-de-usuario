@@ -1,0 +1,160 @@
+{
+  "/__docusaurus/debug-5ff": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/config-5ba": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/content-a2b": {
+    "__comp": "__comp---theme-debug-contentba-8-ce7",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    },
+    "__props": "__props---docusaurus-debug-content-3-c-0-be2"
+  },
+  "/__docusaurus/debug/globalData-c3c": {
+    "__comp": "__comp---theme-debug-global-dataede-0fa",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/metadata-156": {
+    "__comp": "__comp---theme-debug-site-metadata-68-e-3d4",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/registry-88c": {
+    "__comp": "__comp---theme-debug-registry-679-501",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/routes-000": {
+    "__comp": "__comp---theme-debug-routes-946-699",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/markdown-page-3d7": {
+    "__comp": "__comp---theme-mdx-page-1-f-3-b90",
+    "__context": {
+      "plugin": "plugin---markdown-pagea-74-7b5"
+    },
+    "content": "content---markdown-page-393-028"
+  },
+  "/docs-f5a": {
+    "__comp": "__comp---theme-docs-root-5-e-9-0b6",
+    "__context": {
+      "plugin": "plugin---docsaba-d7c"
+    }
+  },
+  "/docs-118": {
+    "__comp": "__comp---theme-doc-version-roota-7-b-5de",
+    "__props": "__props---docs-005-788"
+  },
+  "/docs-aa2": {
+    "__comp": "__comp---theme-doc-roota-94-67a"
+  },
+  "/docs/category/catálogos-602": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-category-catalogos-019-10e"
+  },
+  "/docs/category/conexión-58e": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-category-conexion-093-557"
+  },
+  "/docs/category/entidades-785": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-category-entidades-56-e-3fd"
+  },
+  "/docs/category/integración-71c": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-category-integracionaa-4-c17"
+  },
+  "/docs/category/integraciones-4f9": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-category-integraciones-2-d-0-0cc"
+  },
+  "/docs/category/procesos-f8c": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-category-procesosff-8-376"
+  },
+  "/docs/category/propiedades-950": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-category-propiedadesd-2-e-359"
+  },
+  "/docs/category/sincronizaciones-3b8": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---docs-category-sincronizaciones-418-e04"
+  },
+  "/docs/Integración/Catálogos/-7b4": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-integracion-catalogos-d-6-f-dcc"
+  },
+  "/docs/Integración/Conexión/Adaptadores/-54f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-integracion-conexion-adaptadores-d-3-f-634"
+  },
+  "/docs/Integración/Conexión/Conexiones/-c7a": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-integracion-conexion-conexiones-ae-3-e7b"
+  },
+  "/docs/Integración/Conexión/Repositorios/-bd4": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-integracion-conexion-repositorios-3-eb-7f3"
+  },
+  "/docs/Integración/Conexión/Servidores/-0f2": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-integracion-conexion-servidores-a-82-c1d"
+  },
+  "/docs/Integración/Entidades/-998": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-integracion-entidades-e-3-a-85b"
+  },
+  "/docs/Integración/Integraciones/integracion-386": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-integracion-integraciones-integracion-69-f-fc5"
+  },
+  "/docs/Integración/Procesos/-156": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-integracion-procesos-424-da1"
+  },
+  "/docs/Integración/Procesos/Proceso-carga-c30": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-integracion-procesos-proceso-carga-7-da-2e7"
+  },
+  "/docs/Integración/Procesos/Proceso-extracción-2ec": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-integracion-procesos-proceso-extraccion-0-ce-913"
+  },
+  "/docs/Integración/Procesos/Proceso-transformación-a41": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-integracion-procesos-proceso-transformacionb-17-3bd"
+  },
+  "/docs/Integración/Propiedades/-c01": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-integracion-propiedades-fe-7-c14"
+  },
+  "/docs/Integración/Sincronizaciones/Sincronización-806": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-integracion-sincronizaciones-sincronizacion-079-43f"
+  },
+  "/docs/intro-61d": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-intro-0-e-3-be1"
+  },
+  "/-2e1": {
+    "__comp": "__comp---site-src-pages-index-jsc-4-f-f99",
+    "__context": {
+      "plugin": "plugin---markdown-pagea-74-7b5"
+    },
+    "config": "config---5-e-9-4f3"
+  }
+}

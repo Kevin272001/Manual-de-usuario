@@ -1,0 +1,24 @@
+{
+  "id": "Integración/Conexión/conexion",
+  "title": "conexion",
+  "description": "",
+  "source": "@site/docs/Integración/Conexión/conexion.md",
+  "sourceDirName": "Integración/Conexión",
+  "slug": "/Integración/Conexión/conexion",
+  "permalink": "/docs/Integración/Conexión/conexion",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Integración/Conexión/conexion.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Congratulations!",
+    "permalink": "/docs/Integración/congratulations"
+  },
+  "next": {
+    "title": "Tutorial - Extras",
+    "permalink": "/docs/category/tutorial---extras"
+  }
+}

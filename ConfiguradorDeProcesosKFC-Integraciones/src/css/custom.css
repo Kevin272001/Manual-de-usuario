@@ -1,0 +1,60 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* You can override the default Infima variables here. */
+:root {
+  --ifm-color-primary: #8b1424; /* Original primary color */
+  --ifm-color-primary-dark: #a6192e; /* KFC red */
+  --ifm-color-primary-darker: #000000; /* KFC black */
+  --ifm-color-primary-darkest: #205d3b; /* Original darkest */
+  --ifm-color-primary-light: #fff1e2; /* KFC cream */
+  --ifm-color-primary-lighter: #f5d4b7; /* KFC beige */
+  --ifm-color-primary-lightest: #ffffff; /* KFC white */
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+
+  /* Footer background customization */
+  --footer-bg-color: #a6192e; /* KFC red for footer background */
+  --footer-text-color: #ffffff; /* KFC white for text */
+  --footer-link-color: #fff1e2; /* KFC cream for links */
+  --footer-link-hover-color: #f5d4b7; /* KFC beige for hover links */
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #f4213d; /* Original dark theme primary */
+  --ifm-color-primary-dark: #a6192e; /* KFC red for dark mode */
+  --ifm-color-primary-darker: #000000; /* KFC black for dark mode */
+  --ifm-color-primary-darkest: #1a8870; /* Original darkest for dark mode */
+  --ifm-color-primary-light: #fff1e2; /* KFC cream for dark mode */
+  --ifm-color-primary-lighter: #f5d4b7; /* KFC beige for dark mode */
+  --ifm-color-primary-lightest: #ffffff; /* KFC white for dark mode */
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+
+  /* Footer customization in dark mode */
+  --footer-bg-color: #000000; /* KFC black for dark mode footer */
+  --footer-text-color: #fff1e2; /* KFC cream for text in dark mode */
+  --footer-link-color: #f5d4b7; /* KFC beige for links in dark mode */
+  --footer-link-hover-color: #ffffff; /* KFC white for hover links in dark mode */
+}
+
+/* Footer styles */
+.footer {
+  background-color: #000000; /* Fondo negro */
+  color: #fff1e2; /* Texto crema */
+}
+
+.footer a {
+  color: #f5d4b7; /* Beige para enlaces */
+}
+
+.footer a:hover {
+  color: #ffffff; /* Blanco en hover */
+}
+
+
+
+

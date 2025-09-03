@@ -1,0 +1,8 @@
+{
+    "label": "Catálogos",
+    "position": 7,
+    "link": {
+      "type": "generated-index",
+      "description": "El módulo de Catálogo centraliza la gestión de listas utilizadas en toda la aplicación, permitiendo su integración en menús desplegables y evitando el uso de datos codificados."
+    }
+  }

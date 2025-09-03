@@ -1,0 +1,27 @@
+{
+  "id": "Integración/Sincronizaciones/Sincronización",
+  "title": "Sincronizaciones",
+  "description": "Manual de Usuario para la gestión de sincronizaciones en MaxPoint.",
+  "source": "@site/docs/Integración/Sincronizaciones/Sincronización.md",
+  "sourceDirName": "Integración/Sincronizaciones",
+  "slug": "/Integración/Sincronizaciones/Sincronización",
+  "permalink": "/docs/Integración/Sincronizaciones/Sincronización",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Integración/Sincronizaciones/Sincronización.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Sincronizaciones",
+    "description": "Manual de Usuario para la gestión de sincronizaciones en MaxPoint."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Sincronizaciones",
+    "permalink": "/docs/category/sincronizaciones"
+  },
+  "next": {
+    "title": "Integraciones",
+    "permalink": "/docs/category/integraciones"
+  }
+}

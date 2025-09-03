@@ -1,0 +1,138 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "Integración/Catálogos/Catálogos",
+              "path": "/docs/Integración/Catálogos/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Integración/Conexión/Adaptadores/Adaptadores",
+              "path": "/docs/Integración/Conexión/Adaptadores/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Integración/Conexión/Conexiones/Conexiones",
+              "path": "/docs/Integración/Conexión/Conexiones/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Integración/Conexión/Repositorios/Repositorios",
+              "path": "/docs/Integración/Conexión/Repositorios/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Integración/Conexión/Servidores/Servidores",
+              "path": "/docs/Integración/Conexión/Servidores/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Integración/Entidades/Entidades",
+              "path": "/docs/Integración/Entidades/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Integración/Integraciones/integracion",
+              "path": "/docs/Integración/Integraciones/integracion",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Integración/Procesos/Proceso-carga",
+              "path": "/docs/Integración/Procesos/Proceso-carga",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Integración/Procesos/Proceso-extracción",
+              "path": "/docs/Integración/Procesos/Proceso-extracción",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Integración/Procesos/Proceso-transformación",
+              "path": "/docs/Integración/Procesos/Proceso-transformación",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Integración/Procesos/Procesos",
+              "path": "/docs/Integración/Procesos/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Integración/Propiedades/Propiedades",
+              "path": "/docs/Integración/Propiedades/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Integración/Sincronizaciones/Sincronización",
+              "path": "/docs/Integración/Sincronizaciones/Sincronización",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "intro",
+              "path": "/docs/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/integración",
+              "path": "/docs/category/integración",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/sincronizaciones",
+              "path": "/docs/category/sincronizaciones",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/integraciones",
+              "path": "/docs/category/integraciones",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/procesos",
+              "path": "/docs/category/procesos",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/conexión",
+              "path": "/docs/category/conexión",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/entidades",
+              "path": "/docs/category/entidades",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/propiedades",
+              "path": "/docs/category/propiedades",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/catálogos",
+              "path": "/docs/category/catálogos",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/docs/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "Integración/Procesos/Proceso-carga",
+  "title": "Creación de un proceso carga",
+  "description": "Creación de un Proceso de Carga",
+  "source": "@site/docs/Integración/Procesos/Proceso-carga.md",
+  "sourceDirName": "Integración/Procesos",
+  "slug": "/Integración/Procesos/Proceso-carga",
+  "permalink": "/docs/Integración/Procesos/Proceso-carga",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Integración/Procesos/Proceso-carga.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Creación de un proceso carga"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Creación de un Proceso de Transformación",
+    "permalink": "/docs/Integración/Procesos/Proceso-transformación"
+  },
+  "next": {
+    "title": "Conexión",
+    "permalink": "/docs/category/conexión"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "Integración/Conexión/Servidores/CrearServidor",
+  "title": "CrearServidor",
+  "description": "",
+  "source": "@site/docs/Integración/Conexión/Servidores/CrearServidor.md",
+  "sourceDirName": "Integración/Conexión/Servidores",
+  "slug": "/Integración/Conexión/Servidores/CrearServidor",
+  "permalink": "/docs/Integración/Conexión/Servidores/CrearServidor",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Integración/Conexión/Servidores/CrearServidor.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Lista de Servidores",
+    "permalink": "/docs/Integración/Conexión/Servidores/"
+  },
+  "next": {
+    "title": "Tutorial - Extras",
+    "permalink": "/docs/category/tutorial---extras"
+  }
+}

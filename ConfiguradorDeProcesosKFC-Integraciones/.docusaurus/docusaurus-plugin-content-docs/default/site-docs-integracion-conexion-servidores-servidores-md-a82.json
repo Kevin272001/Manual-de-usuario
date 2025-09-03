@@ -1,0 +1,27 @@
+{
+  "id": "Integración/Conexión/Servidores/Servidores",
+  "title": "Servidores",
+  "description": "Requerimientos - Administrar Servidor",
+  "source": "@site/docs/Integración/Conexión/Servidores/Servidores.md",
+  "sourceDirName": "Integración/Conexión/Servidores",
+  "slug": "/Integración/Conexión/Servidores/",
+  "permalink": "/docs/Integración/Conexión/Servidores/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Integración/Conexión/Servidores/Servidores.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Conexión",
+    "permalink": "/docs/category/conexión"
+  },
+  "next": {
+    "title": "Gestión de Adapatadores",
+    "permalink": "/docs/Integración/Conexión/Adaptadores/"
+  }
+}

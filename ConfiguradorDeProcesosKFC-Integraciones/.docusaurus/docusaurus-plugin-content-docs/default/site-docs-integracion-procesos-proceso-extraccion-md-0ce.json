@@ -1,0 +1,27 @@
+{
+  "id": "Integración/Procesos/Proceso-extracción",
+  "title": "Creación de un Proceso de Extracción",
+  "description": "Para configurar un proceso de extracción, completa los siguientes campos:",
+  "source": "@site/docs/Integración/Procesos/Proceso-extracción.md",
+  "sourceDirName": "Integración/Procesos",
+  "slug": "/Integración/Procesos/Proceso-extracción",
+  "permalink": "/docs/Integración/Procesos/Proceso-extracción",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Integración/Procesos/Proceso-extracción.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Procesos",
+    "permalink": "/docs/category/procesos"
+  },
+  "next": {
+    "title": "Procesos",
+    "permalink": "/docs/Integración/Procesos/"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "intro",
+  "title": "Introducción",
+  "description": "Bienvenido al Manual de Usuario de MaxPoint 2.0, una herramienta robusta y flexible diseñada para facilitar el Configurador de Procesos. En esta documentación, encontrarás todos los recursos necesarios para comprender y utilizar MaxPoint de manera eficiente.",
+  "source": "@site/docs/intro.md",
+  "sourceDirName": ".",
+  "slug": "/intro",
+  "permalink": "/docs/intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/intro.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "title": "Introducción",
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "next": {
+    "title": "Integración",
+    "permalink": "/docs/category/integración"
+  }
+}

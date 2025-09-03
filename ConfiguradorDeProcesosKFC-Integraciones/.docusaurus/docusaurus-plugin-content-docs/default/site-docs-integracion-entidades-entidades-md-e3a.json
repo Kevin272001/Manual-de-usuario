@@ -1,0 +1,27 @@
+{
+  "id": "Integración/Entidades/Entidades",
+  "title": "Administración de Entidades en MaxPoint",
+  "description": "Introducción",
+  "source": "@site/docs/Integración/Entidades/Entidades.md",
+  "sourceDirName": "Integración/Entidades",
+  "slug": "/Integración/Entidades/",
+  "permalink": "/docs/Integración/Entidades/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Integración/Entidades/Entidades.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Entidades",
+    "permalink": "/docs/category/entidades"
+  },
+  "next": {
+    "title": "Propiedades",
+    "permalink": "/docs/category/propiedades"
+  }
+}

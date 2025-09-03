@@ -1,0 +1,27 @@
+{
+  "id": "Integración/Integraciones/procesos",
+  "title": "Módulo de Procesos en MaxPoint",
+  "description": "Guía completa sobre la administración de procesos en MaxPoint.",
+  "source": "@site/docs/Integración/Integraciones/procesos.md",
+  "sourceDirName": "Integración/Integraciones",
+  "slug": "/Integración/Integraciones/procesos",
+  "permalink": "/docs/Integración/Integraciones/procesos",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Integración/Integraciones/procesos.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Módulo de Procesos en MaxPoint",
+    "description": "Guía completa sobre la administración de procesos en MaxPoint."
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Administración de Integraciones en MaxPoint",
+    "permalink": "/docs/Integración/Integraciones/integracion"
+  },
+  "next": {
+    "title": "Administración de Sincronizaciones en MaxPoint",
+    "permalink": "/docs/Integración/Integraciones/sincronizador"
+  }
+}

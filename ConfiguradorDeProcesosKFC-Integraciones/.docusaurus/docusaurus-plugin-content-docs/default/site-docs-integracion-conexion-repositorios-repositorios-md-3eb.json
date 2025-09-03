@@ -1,0 +1,27 @@
+{
+  "id": "Integración/Conexión/Repositorios/Repositorios",
+  "title": "Repositorios",
+  "description": "Introducción",
+  "source": "@site/docs/Integración/Conexión/Repositorios/Repositorios.md",
+  "sourceDirName": "Integración/Conexión/Repositorios",
+  "slug": "/Integración/Conexión/Repositorios/",
+  "permalink": "/docs/Integración/Conexión/Repositorios/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Integración/Conexión/Repositorios/Repositorios.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Gestión de Adapatadores",
+    "permalink": "/docs/Integración/Conexión/Adaptadores/"
+  },
+  "next": {
+    "title": "Conexiones",
+    "permalink": "/docs/Integración/Conexión/Conexiones/"
+  }
+}

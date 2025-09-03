@@ -1,0 +1,8 @@
+{
+    "label": "Entidades",
+    "position": 5,
+    "link": {
+      "type": "generated-index",
+      "description": "MaxPoint permite administrar entidades a través de una interfaz intuitiva. En esta guía, se explica cómo visualizar, editar y crear nuevas entidades dentro del sistema."
+    }
+  }

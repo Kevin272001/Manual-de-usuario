@@ -1,0 +1,24 @@
+{
+  "id": "Integración/Conexión/Entidades/Entidades",
+  "title": "Entidades",
+  "description": "",
+  "source": "@site/docs/Integración/Conexión/Entidades/Entidades.md",
+  "sourceDirName": "Integración/Conexión/Entidades",
+  "slug": "/Integración/Conexión/Entidades/",
+  "permalink": "/docs/Integración/Conexión/Entidades/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Integración/Conexión/Entidades/Entidades.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Entidades",
+    "permalink": "/docs/category/entidades"
+  },
+  "next": {
+    "title": "Repositorios",
+    "permalink": "/docs/category/repositorios"
+  }
+}

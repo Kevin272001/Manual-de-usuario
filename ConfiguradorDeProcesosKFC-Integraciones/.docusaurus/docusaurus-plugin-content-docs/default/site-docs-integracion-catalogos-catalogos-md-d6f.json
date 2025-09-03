@@ -1,0 +1,24 @@
+{
+  "id": "Integración/Catálogos/Catálogos",
+  "title": "Catálogo",
+  "description": "Los catálogos tienen una estructura jerárquica padre-hijo, lo que significa que primero se deben crear los catálogos principales antes de agregar sus registros dependientes. Esto facilita una administración más flexible y organizada de la información.",
+  "source": "@site/docs/Integración/Catálogos/Catálogos.md",
+  "sourceDirName": "Integración/Catálogos",
+  "slug": "/Integración/Catálogos/",
+  "permalink": "/docs/Integración/Catálogos/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/Integración/Catálogos/Catálogos.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "title": "Catálogo",
+    "sidebar_position": 4
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Catálogos",
+    "permalink": "/docs/category/catálogos"
+  }
+}
